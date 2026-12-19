@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>AbpCore.Framework</RootNamespace>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\AbpCore.Framework.Application\AbpCore.Framework.Application.csproj" />
+    <ProjectReference Include="..\AbpCore.Framework.Domain.Tests\AbpCore.Framework.Domain.Tests.csproj" />
+  </ItemGroup>
+
+</Project>

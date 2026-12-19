@@ -1,0 +1,22 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+  </Configurations>
+
+  <Folder Name="/src/">
+    <Project Path="src/AbpCore.Framework.Domain.Shared/AbpCore.Framework.Domain.Shared.csproj" />
+    <Project Path="src/AbpCore.Framework.Domain/AbpCore.Framework.Domain.csproj" />
+    <Project Path="src/AbpCore.Framework.Application.Contracts/AbpCore.Framework.Application.Contracts.csproj" />
+    <Project Path="src/AbpCore.Framework.Application/AbpCore.Framework.Application.csproj" />
+    <Project Path="src/AbpCore.Framework.EntityFrameworkCore/AbpCore.Framework.EntityFrameworkCore.csproj" />
+    <Project Path="src/AbpCore.Framework.HttpApi/AbpCore.Framework.HttpApi.csproj" />
+    <Project Path="src/AbpCore.Framework.HttpApi.Client/AbpCore.Framework.HttpApi.Client.csproj" />
+  </Folder>
+
+  <Folder Name="/test/">
+    <Project Path="test/AbpCore.Framework.TestBase/AbpCore.Framework.TestBase.csproj" />
+    <Project Path="test/AbpCore.Framework.Domain.Tests/AbpCore.Framework.Domain.Tests.csproj" />
+    <Project Path="test/AbpCore.Framework.Application.Tests/AbpCore.Framework.Application.Tests.csproj" />
+    <Project Path="test/AbpCore.Framework.EntityFrameworkCore.Tests/AbpCore.Framework.EntityFrameworkCore.Tests.csproj" />
+  </Folder>
+</Solution>

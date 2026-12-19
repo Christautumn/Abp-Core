@@ -1,0 +1,49 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+*.nupkg
+
+# IDE
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Logs
+Logs/
+*.log
+logs/
+
+# Runtime / local state
+*.pfx
+*.p12
+*.pem
+*.key
+appsettings.secrets.json
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Tests
+[Tt]est[Rr]esult*/
+*.trx
+coverage/
+*.coverage
+
+# Node / front-end assets (pure API projects should not need these)
+node_modules/
+wwwroot/libs/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,24 @@
+# 本地开发基础设施示例（按需使用 / 修改）。
+# 启动：docker compose -f etc/docker/docker-compose.yml up -d
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: abpcore-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "Your_password123"
+    ports:
+      - "1433:1433"
+    volumes:
+      - abpcore-sqlserver-data:/var/opt/mssql
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: abpcore-redis
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+volumes:
+  abpcore-sqlserver-data:
